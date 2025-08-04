@@ -7,6 +7,7 @@ import './App.css';
 const App = () => {
   const activeCount = useActiveCount();
   const completedCount = useCompletedCount();
+  
   return (
     <div className="app">
       <header className="app-header">
